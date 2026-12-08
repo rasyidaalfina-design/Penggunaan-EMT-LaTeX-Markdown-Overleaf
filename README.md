@@ -14,14 +14,14 @@ Repositori ini mendokumentasikan penggunaan Euler Math Toolbox (EMT), LaTeX, Mar
 
 
 **Hasil Akhir (PDF)**
-Berikut tautan menuju dokumen PDF yang tersedia di folder PDF/:
+Berikut tautan menuju dokumen PDF yang tersedia di folder PDF:
 1. [Aplikom 1](PDF/1. 25030630074_Alfina Rasyida_Aplikom1.pdf)
-2. [Aplikom 2](PDF/2. 25030630074_Alfina Rasyida_Aplikom2.pdf)
-3. [Aplikom 3](PDF/3. 25030630074_Alfina Rasyida_Aplikom3.pdf)
-4. [Aplikom 4](PDF/4. 25030630074_Alfina Rasyida_Aplikom4.pdf)
-5. [Aplikom 5](PDF/5. 25030630074_Alfina Rasyida_Aplikom5.pdf)
-6. [Aplikom 6](PDF/6. 25030630074_Alfina Rasyida_Aplikom6.pdf)
-7. [Aplikom 7](PDF/7. 25030630074_Alfina Rasyida_Aplikom7.pdf)
+3. [Aplikom 2](PDF/2. 25030630074_Alfina Rasyida_Aplikom2.pdf)
+4. [Aplikom 3](PDF/3. 25030630074_Alfina Rasyida_Aplikom3.pdf)
+5. [Aplikom 4](PDF/4. 25030630074_Alfina Rasyida_Aplikom4.pdf)
+6. [Aplikom 5](PDF/5. 25030630074_Alfina Rasyida_Aplikom5.pdf)
+7. [Aplikom 6](PDF/6. 25030630074_Alfina Rasyida_Aplikom6.pdf)
+8. [Aplikom 7](PDF/7. 25030630074_Alfina Rasyida_Aplikom7.pdf)
    
 **Teknologi yang Digunakan**
 - Euler Math Toolbox (EMT)
