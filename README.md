@@ -1,6 +1,8 @@
 **Penggunaan EMT, LaTeX, Markdown, dan Overleaf**
+
 Deskripsi
 Repositori ini mendokumentasikan penggunaan Euler Math Toolbox (EMT), LaTeX, Markdown, dan Overleaf dalam pengolahan serta penyusunan dokumen digital. Repositori mencakup notebook EMT, berkas LaTeX dan Markdown, dokumen PDF, serta gambar pendukung.
+
 **Struktur Repositori**
 | Folder | Isi |
 |---|---|
