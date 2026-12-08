@@ -1,0 +1,287 @@
+﻿% ====================================================================
+% PENGENALAN EULER MATH TOOLBOX (EMT)
+% ====================================================================
+% Nama            : ALFINA RASYIDA
+%% NIM             : 25030630074
+%% Program Studi   : Matematika
+%% ====================================================================
+% 
+% * A. PENGERTIAN EULER MATH TOOLBOX
+% 
+% Euler Math Toolbox (EMT) adalah perangkat lunak matematika interaktif
+% yang dapat digunakan untuk perhitungan numerik, manipulasi simbolik,
+% pemrograman matematika, operasi matriks, penyelesaian persamaan, dan
+% visualisasi grafik 2D maupun 3D. EMT menggunakan notebook yang dapat
+% memuat teks penjelasan, perintah, hasil perhitungan, dan grafik dalam
+% satu dokumen.
+% 
+% EMT juga terintegrasi dengan Maxima untuk aljabar simbolik. Notebook
+% dapat disimpan sebagai file EMT dan diekspor ke format seperti HTML
+% atau PDF (ekspor PDF memerlukan instalasi LaTeX yang sesuai).
+% 
+% * B. FITUR-FITUR UTAMA EMT
+% 
+% 1. Komputasi numerik    Digunakan untuk operasi hitung, evaluasi
+% fungsi, dan perhitungan    numerik. Contoh:
+% 
+>2*(5+3)/4
+4
+>sqrt(144)
+12
+% 
+% 2. Komputasi simbolik dengan Maxima
+%    Digunakan untuk menjabarkan, memfaktorkan, dan menyederhanakan
+%    ekspresi aljabar secara simbolik. Contoh:
+% 
+>&expand((x+2)^3)
+
+                          3      2
+                         x  + 6 x  + 12 x + 8
+
+>&factor(x^2-5*x+6)
+
+                           (x - 3) (x - 2)
+
+% 
+% 3. Matriks dan aljabar linear
+%    EMT mendukung pembuatan matriks, determinan, invers, dan operasi
+%    aljabar linear. Contoh:
+% 
+>M=[1,3;2,8]
+            1             3 
+            2             8 
+>det(M)
+2
+>inv(M)
+            4          -1.5 
+           -1           0.5 
+% 
+% 4. Penyelesaian persamaan
+%    EMT dapat membantu mencari akar persamaan tunggal maupun solusi
+%    sistem persamaan. Contoh:
+% 
+>&solve(x^2-4=0,x)
+
+                           [x = - 2, x = 2]
+
+>&solve([x+y=5,2*x-y=1],[x,y])
+
+                           [[x = 2, y = 3]]
+
+% 
+% 5. Grafik dua dimensi (2D)
+%    Fungsi plot2d digunakan untuk menampilkan grafik fungsi atau data.
+%    Tanda titik dua di akhir perintah memasukkan grafik ke notebook.
+% 
+>plot2d("x^2-4*x+3",-1,5):
+% 
+% 6. Grafik tiga dimensi (3D)
+%    EMT juga dapat menampilkan permukaan fungsi dua variabel.
+% 
+>plot3d("x^2+y^2"):
+% 
+% 7. Fungsi dan pemrograman
+%    Pengguna dapat mendefinisikan fungsi sendiri untuk dipakai kembali.
+% 
+>function f(x) := x^2+3*x-5
+>f(2)
+5
+% 
+% 8. Bilangan kompleks
+%    EMT mendukung bilangan yang memiliki bagian real dan imajiner.
+% 
+>z:=3+4i
+3+4i
+>re(z)
+3
+>im(z)
+4
+>abs(z)
+5
+% 
+% 9. Visualisasi dan ekspor notebook
+%    Notebook menggabungkan komentar, perintah, keluaran, dan grafik.
+%    Dokumen dapat disimpan sebagai file .en dan diekspor ke beberapa
+%    format melalui menu EMT.
+% 
+% * C. OPERASI DAN FUNGSI MATEMATIKA DASAR
+% 
+% EMT dapat berfungsi seperti kalkulator matematika. Operator dasar
+% meliputi + (penjumlahan), - (pengurangan), * (perkalian), / (pembagian),
+% dan ^ (perpangkatan).
+% 
+>2*(5+3)/4
+4
+>3^4-12
+69
+>10/2
+5
+>5^2
+25
+% 
+% Pembahasan:
+% Hasil berturut-turut adalah 4, 69, 5, dan 25. Perintah dievaluasi
+% oleh EMT dan hasilnya ditampilkan di bawah setiap baris perintah.
+% 
+% * D. FUNGSI MATEMATIKA BAWAAN
+% 
+% EMT menyediakan berbagai fungsi, antara lain trigonometri,
+% eksponensial, logaritma, dan akar kuadrat. Fungsi trigonometri
+% menggunakan satuan radian.
+% 
+>sin(pi/2)+cos(pi)
+0
+>log(exp(1))
+1
+>sqrt(144)
+12
+% 
+% Pembahasan:
+% Hasil yang diharapkan berturut-turut adalah 0, 1, dan 12.
+% 
+% * E. MEMBUAT FUNGSI SATU BARIS
+% 
+% Fungsi satu baris memungkinkan pengguna menyimpan rumus dengan nama
+% tertentu dan memanggilnya kembali dengan nilai masukan yang berbeda.
+% 
+>function g(x) := x^2+3*x-5
+>g(2)
+5
+>g(3)
+13
+% 
+% Pembahasan:
+% Untuk x=2 diperoleh 5, sedangkan untuk x=3 diperoleh 13.
+% 
+% * F. OPERASI BILANGAN KOMPLEKS
+% 
+% Bilangan kompleks berbentuk a+bi, dengan a sebagai bagian real dan
+% b sebagai koefisien bagian imajiner.
+% 
+>z:=3+4i
+3+4i
+>z+(1-2i)
+4+2i
+>re(z)
+3
+>im(z)
+4
+>abs(z)
+5
+>arg(z)
+0.927295218002
+% 
+% Pembahasan:
+% Untuk z=3+4i, bagian real adalah 3, bagian imajiner adalah 4,
+% modulus adalah 5, dan argumen dinyatakan dalam radian.
+% 
+% * G. MANIPULASI EKSPRESI ALJABAR
+% 
+% EMT terintegrasi dengan Maxima untuk melakukan operasi simbolik.
+% Perintah expand menjabarkan, factor memfaktorkan, dan ratsimp
+% menyederhanakan pecahan rasional.
+% 
+>&expand((x+4)^3)
+
+                         3       2
+                        x  + 12 x  + 48 x + 64
+
+>&factor(x^2-7*x+12)
+
+                           (x - 4) (x - 3)
+
+>&ratsimp((x^2-1)/(x+1))
+
+                                x - 1
+
+% 
+% Pembahasan:
+% (x+4)^3 menjadi x^3+12*x^2+48*x+64.
+% x^2-7*x+12 difaktorkan menjadi (x-4)*(x-3).
+% Pecahan (x^2-1)/(x+1) disederhanakan menjadi x-1.
+% 
+% * H. MENYELESAIKAN PERSAMAAN TUNGGAL
+% 
+% Perintah solve dapat digunakan untuk mencari akar persamaan.
+% Contoh berikut mencari akar persamaan x^2-4=0.
+% 
+>&solve(x^2-4=0,x)
+
+                           [x = - 2, x = 2]
+
+>solve("x^2-4",1)
+2
+% 
+% Pembahasan:
+% Akar persamaan secara simbolik adalah x=-2 dan x=2. Perintah kedua
+% mencoba mencari akar secara numerik dengan tebakan awal 1.
+% 
+% * I. SISTEM PERSAMAAN LINEAR
+% 
+% Sistem persamaan linear diselesaikan secara bersamaan dengan
+% memasukkan daftar persamaan dan daftar variabel.
+% 
+>&solve([x+y=5,2*x-y=1],[x,y])
+
+                           [[x = 2, y = 3]]
+
+% 
+% Pembahasan:
+% Solusi sistem adalah x=2 dan y=3. Pemeriksaan:
+% x+y=2+3=5 dan 2*x-y=2(2)-3=1.
+% 
+% * J. MATRIKS, DETERMINAN, DAN INVERS
+% 
+% Dalam EMT, matriks dapat dibuat dengan tanda kurung siku. Koma
+% memisahkan elemen dalam satu baris, sedangkan titik koma memisahkan
+% baris matriks.
+% 
+>M=[1,3;2,8]
+            1             3 
+            2             8 
+>det(M)
+2
+>inv(M)
+            4          -1.5 
+           -1           0.5 
+% 
+% Pembahasan:
+% Determinan M adalah 1*8-3*2=2. Karena determinan tidak sama dengan
+% nol, matriks tersebut mempunyai invers.
+% 
+% * K. VISUALISASI GRAFIK 2D
+% 
+% Grafik fungsi kuadrat f(x)=x^2-4*x+3 digunakan untuk melihat bentuk
+% parabola dan titik potong dengan sumbu-x.
+% 
+>plot2d("x^2-4*x+3",-1,5,title="Grafik f(x)=x^2-4x+3",xl="x",yl="f(x)"):
+ %image% TugasAplikom2Alfina25030630074-001.png
+% 
+% Pembahasan:
+% Fungsi dapat difaktorkan menjadi (x-1)*(x-3), sehingga akar-akarnya
+% x=1 dan x=3. Pada grafik, parabola memotong sumbu-x di kedua titik
+% tersebut dan terbuka ke atas.
+% 
+% * L. VISUALISASI GRAFIK 3D
+% 
+% EMT juga dapat menggambarkan permukaan fungsi dua variabel, misalnya
+% z=x^2+y^2. Grafik permukaan ini berbentuk mangkuk yang terbuka ke atas.
+% 
+>plot3d("x^2+y^2",title="Permukaan z=x^2+y^2"):
+ %image% TugasAplikom2Alfina25030630074-002.png
+>
+% 
+% Pembahasan:
+% Nilai z minimum adalah 0 ketika x=0 dan y=0. Semakin jauh titik dari
+% pusat (0,0), semakin besar nilai z.
+% 
+% * M. KESIMPULAN
+% 
+% Euler Math Toolbox merupakan perangkat lunak matematika interaktif
+% yang menyediakan fitur perhitungan numerik, aljabar simbolik,
+% penyelesaian persamaan, matriks, pemrograman fungsi, bilangan kompleks,
+% serta visualisasi grafik 2D dan 3D. Antarmuka notebook memungkinkan
+% penjelasan, perintah, hasil, dan grafik disusun dalam satu dokumen.
+% Dengan mempelajari fitur-fitur dasar tersebut, pengguna memiliki
+% dasar untuk memanfaatkan EMT pada materi matematika yang lebih lanjut.
+% 
