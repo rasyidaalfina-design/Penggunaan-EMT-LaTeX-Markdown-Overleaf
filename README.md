@@ -18,6 +18,7 @@ Berikut tautan menuju dokumen PDF yang tersedia di folder PDF/:
 5. [Aplikom 5](PDF/5. 25030630074_Alfina Rasyida_Aplikom5.pdf)
 6. [Aplikom 6](PDF/6. 25030630074_Alfina Rasyida_Aplikom6.pdf)
 7. [Aplikom 7](PDF/7. 25030630074_Alfina Rasyida_Aplikom7.pdf)
+   
 **Teknologi yang Digunakan**
 - Euler Math Toolbox (EMT)
 - LaTeX
