@@ -9,6 +9,8 @@ Repositori ini mendokumentasikan penggunaan Euler Math Toolbox (EMT), LaTeX, Mar
 | `Markdown/` | Berkas Markdown (`.md`) |
 | `PDF/` | Dokumen hasil akhir dalam format PDF |
 | `Images/` | Gambar dan media pendukung |
+
+
 **Hasil Akhir (PDF)**
 Berikut tautan menuju dokumen PDF yang tersedia di folder PDF/:
 1. [Aplikom 1](PDF/1. 25030630074_Alfina Rasyida_Aplikom1.pdf)
@@ -24,10 +26,6 @@ Berikut tautan menuju dokumen PDF yang tersedia di folder PDF/:
 - LaTeX
 - Markdown
 - Overleaf
-**Teknologi yang Digunakan**
-- Euler Math Toolbox (EMT)
-- LaTeX
-- Markdown
-- Overleaf
+
 **Tujuan**
 Repositori ini menjadi dokumentasi penggunaan berbagai format dokumen dan perangkat lunak untuk mendukung pengolahan serta penyusunan dokumen digital.
